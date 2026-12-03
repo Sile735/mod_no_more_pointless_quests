@@ -4,7 +4,7 @@
 ::mod_nmpq <- {
 	ID = "mod_nmpq",
 	Name = "No More Pointless Quests",
-	Version = "0.2.0",	// keep in sync with the GitHub release tag
+	Version = "0.3.0",	// keep in sync with the GitHub release tag
 	GitHubURL = "https://github.com/Sile735/mod_no_more_pointless_quests"
 };
 
